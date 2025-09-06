@@ -1,0 +1,44 @@
+[
+    {
+        "id":1,
+         "name":"Story Book",
+         "title":"Lorem,ipsum dolor sit amet con.",
+         "price":0,
+         "image":"https://www.freepik.com/free-photo/various-books-with-spectacles-table_991454.htm#fromView=search&page=1&position=5&uuid=3324c3f2-226f-4a60-82e6-b950ad540275&query=book+images"
+    },
+
+    {
+        "id":2,
+         "name":"novel",
+         "title":"Lorem,ipsum dolor sit amet con.",
+         "price":0,
+         "image":"https://images.rawpixel.com/image_png_800/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIzLTA4L3Jhd3BpeGVsb2ZmaWNlMV9jdXRlXzNkX2lsbHVzdHJhdGlvbl9vZl9hX3N0YWNrX29mX2Jvb2tzX2lzb2xhdF81MjhhNmU5Ni0zZjllLTRlOGQtYmEyNy1lZGU3OWU0NTg0YTAucG5n.png"
+    },
+    {
+        "id":3,
+         "name":"Motivational Book",
+         "title":"Lorem,ipsum dolor sit amet con.",
+         "price":0,
+         "image":"https://similarpng.com/_next/image?url=https%3A%2F%2Fimage.similarpng.com%2Ffile%2Fsimilarpng%2Fvery-thumbnail%2F2021%2F07%2FBooks-isolated-on-transparent-background-PNG.png&w=3840&q=75"
+    },
+    {
+        "id":4,
+         "name":"Fiction Book",
+         "title":"Lorem,ipsum dolor sit amet con.",
+         "price":0,
+         "image":"https://collective-white-iovmqlemrl.edgeone.app/"
+    },
+    {
+        "id":5,
+         "name":" Cartoon Book",
+         "title":"Lorem,ipsum dolor sit amet con.",
+         "price":0,
+         "image":"https://collective-white-iovmqlemrl.edgeone.app/"
+    }
+
+
+
+
+
+
+]
